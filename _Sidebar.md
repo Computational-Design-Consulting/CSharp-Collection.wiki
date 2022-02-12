@@ -3,7 +3,7 @@
 ##### Table of Contents  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
-[Solving Tasks](#solving-tasks)
+[Solving Tasks](#-solving-tasks-)
 ...snip...    
 <a name="headers"/>
 ## Headers
