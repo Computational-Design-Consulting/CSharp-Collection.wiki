@@ -1,5 +1,12 @@
 # CSharp-Collection - Content
 
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
+
 ## [Exercises](https://github.com/Computational-Design-Consulting/CSharp-Collection/tree/mainCDC/Exercises)
 
 - [Hello World](https://github.com/Computational-Design-Consulting/CSharp-Collection/tree/mainCDC/Exercises/HelloWorld)  
