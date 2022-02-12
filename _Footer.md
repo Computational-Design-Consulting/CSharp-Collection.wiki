@@ -1,1 +1,1 @@
-<img src=https://user-images.githubusercontent.com/10819086/153712831-86080629-e4a3-4c66-ae72-d4047eb286f7.jpg height=300px style="border-radius: 50%;"></img>
+# An overview of the projects
