@@ -7,9 +7,9 @@
 <a name="headers"/>
 ## Headers
 
-## [Exercises](https://github.com/Computational-Design-Consulting/CSharp-Collection/tree/mainCDC/Exercises)
+## [Exercises](#exercises)
 
-- [Hello World](https://github.com/Computational-Design-Consulting/CSharp-Collection/tree/mainCDC/Exercises/HelloWorld)  
+- [Hello World](#helloworld)  
 - [Schieberegler](https://github.com/Computational-Design-Consulting/CSharp-Collection/tree/mainCDC/Exercises/Schieberegler)  
 ## [Own examples and Ideas](https://github.com/Computational-Design-Consulting/CSharp-Collection/tree/mainCDC/Own%20examples%20and%20Ideas)
 - [Polymorphism Example](https://github.com/Computational-Design-Consulting/CSharp-Collection/tree/mainCDC/Own%20examples%20and%20Ideas/PolymorphismExample)  
